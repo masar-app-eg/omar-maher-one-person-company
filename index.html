@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقدر تعمل شركة لوحدك بالـ AI · خريطة ذهنية لعمر ماهر · كريم راضي</title>
+<meta name="description" content="خريطة ذهنية تفاعلية لفيديو عمر ماهر «تقدر تعمل شركة لوحدك بالـ AI». اضغط أي نقطة ينتقل الفيديو للحظة اللي اتقالت فيها.">
+<style>
+:root{
+  --ink:#0a0f1c; --panel:#111a2e; --panel2:#16223c; --line:#243354;
+  --text:#e9eefb; --dim:#9fb0cf; --gold:#f0b43f; --teal:#3fd3c6; --rose:#ff8a8a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--ink); color:var(--text);
+  font-family:"Segoe UI","Noto Naskh Arabic","Helvetica Neue",Arial,sans-serif;
+  line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1280px;margin:0 auto;padding:22px 18px 80px}
+header{padding:8px 2px 20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+h1{font-size:clamp(22px,3.4vw,34px);margin:0 0 6px;letter-spacing:0}
+h1 .q{color:var(--gold)}
+.sub{color:var(--dim);font-size:15px;margin:0 0 14px}
+.credit{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13.5px;color:var(--dim);align-items:center}
+.credit b{color:var(--text);font-weight:600}
+.pill{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--dim)}
+.pill.own{border-color:var(--gold);color:var(--gold)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:22px;align-items:start}
+@media (max-width:940px){ .layout{grid-template-columns:1fr} .player-col{order:-1;position:static} }
+.player-col{position:sticky;top:16px}
+.player{position:relative;background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden;aspect-ratio:16/9}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13.5px;color:var(--dim);min-height:52px}
+.now b{color:var(--gold)}
+.now .t{color:var(--teal);font-variant-numeric:tabular-nums}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 12px}
+@media (max-width:560px){
+  .sec-en{display:none}
+  .tools input{flex:1 1 100%}
+  .tools button{flex:1 1 0}
+  .ts{min-width:46px}
+  .node-btn{padding:9px 12px}
+}
+.tools input{flex:1;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px}
+.tools input:focus{outline:2px solid var(--teal);outline-offset:1px}
+.tools button{background:var(--panel2);border:1px solid var(--line);color:var(--dim);border-radius:10px;padding:9px 12px;font:inherit;font-size:13px;cursor:pointer}
+.tools button:hover{color:var(--text);border-color:var(--teal)}
+details.sec{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+details.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:13px 15px;background:var(--panel2)}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"▾";color:var(--gold);font-size:12px;transition:transform .18s}
+details.sec:not([open])>summary::before{transform:rotate(-90deg)}
+.sec-ts{color:var(--teal);font-variant-numeric:tabular-nums;font-size:12.5px;background:#0d1526;border:1px solid var(--line);border-radius:7px;padding:1px 7px}
+.sec-ar{font-weight:700;font-size:16px}
+.sec-en{color:var(--dim);font-size:12.5px;font-weight:400;direction:ltr}
+.sec-n{margin-inline-start:auto;color:var(--dim);font-size:12px;border:1px solid var(--line);border-radius:999px;padding:0 8px}
+ul.nodes{margin:0;padding:6px 0 8px;list-style:none}
+li.node{border-top:1px solid #1a2744}
+li.node:first-child{border-top:0}
+.node-btn{display:flex;gap:11px;align-items:flex-start;width:100%;text-align:start;background:none;border:0;color:inherit;font:inherit;padding:9px 15px;cursor:pointer}
+.node-btn:hover{background:#16223c}
+.node-btn:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.ts{color:var(--teal);font-variant-numeric:tabular-nums;font-size:12.5px;min-width:52px;padding-top:2px}
+.titles{display:flex;flex-direction:column;gap:1px;min-width:0}
+.titles .ar{font-size:14.5px}
+.titles .en{font-size:11.5px;color:var(--dim);direction:ltr;text-align:start}
+.body{display:none;padding:0 15px 12px 15px}
+li.node.open .body{display:block}
+.body p{margin:0 0 6px;font-size:13.5px}
+.body p.en{color:var(--dim);font-size:12.5px;direction:ltr;text-align:start}
+li.node.active{background:#1b2b4d}
+li.node.active .ts{color:var(--gold)}
+li.node.active .titles .ar{color:var(--gold)}
+.note{margin-top:22px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--dim);font-size:13px}
+.note a{color:var(--teal)}
+footer{margin-top:26px;color:var(--dim);font-size:12.5px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>تقدر تعمل شركة لوحدك بالـ <span class="q">AI</span></h1>
+  <p class="sub">خريطة ذهنية تفاعلية لفيديو عمر ماهر · 99 نقطة · كل نقطة تنقلك للثانية اللي اتقالت فيها</p>
+  <div class="credit">
+    <span class="pill own">إعداد: كريم راضي</span>
+    <span>الشرح والأفكار: <b>عمر ماهر</b></span>
+    <span class="pill">الفيديو 1 ساعة و52 دقيقة</span>
+    <span class="pill">99 نقطة في 12 قسم</span>
+  </div>
+</header>
+
+<div class="layout">
+  <main>
+    <div class="tools">
+      <input id="q" type="search" placeholder="دوّر على نقطة… (مثال: الذاكرة، MVP، التأمين)" aria-label="بحث في النقاط">
+      <button id="expand" type="button">افتح الكل</button>
+      <button id="collapse" type="button">اقفل الكل</button>
+    </div>
+    <div id="tree">
+  <details class="sec" data-sec="0" open>
+    <summary><span class="sec-ts">0:02</span><span class="sec-ar">المقدمة: الفكرة اللي الفيديو بيجاوب عليها</span><span class="sec-en">Opening: the claim</span><span class="sec-n">4</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="2" data-sec="0">
+        <button class="node-btn" type="button">
+          <span class="ts">0:02</span>
+          <span class="titles"><span class="ar">تقدر تعمل شركة كاملة لوحدك</span><span class="en">One person can run a whole company</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">السؤال اللي الفيديو كله بيجاوب عليه: شخص واحد + AI يقدر يعمل منتج ويسوّقه ويبيعه ويكسب من غير فريق.</p>
+          <p class="en">The question the whole talk answers: one person plus AI can build, market, sell and profit without a team.</p>
+        </div>
+      </li>
+      <li class="node" data-t="40" data-sec="0">
+        <button class="node-btn" type="button">
+          <span class="ts">0:40</span>
+          <span class="titles"><span class="ar">مين عمر ماهر</span><span class="en">Who is speaking</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">15 سنة في الـ AI، شغل مدير عالمي في شركات كبيرة وتعامل مع جهات حكومية ضخمة.</p>
+          <p class="en">Fifteen years in AI, global roles at large companies and work with big government bodies.</p>
+        </div>
+      </li>
+      <li class="node" data-t="60" data-sec="0">
+        <button class="node-btn" type="button">
+          <span class="ts">1:00</span>
+          <span class="titles"><span class="ar">الفيديو مبني على محورين</span><span class="en">Two axes</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">المحور الأول: شكل الأفكار اللي شخص واحد يقدر يعملها. المحور التاني: إزاي الـ AI يساعد في كل مرحلة.</p>
+          <p class="en">Axis one: the kinds of business one person can run. Axis two: how AI helps at every stage.</p>
+        </div>
+      </li>
+      <li class="node" data-t="80" data-sec="0">
+        <button class="node-btn" type="button">
+          <span class="ts">1:20</span>
+          <span class="titles"><span class="ar">المراحل الست لأي بيزنس</span><span class="en">The six stages of any business</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">اكتشاف الفكرة، التأكد من الطلب، التنفيذ، الوصول للناس، البيع، وبعد البيع. مش مقدسة، ممكن تكون أربعة.</p>
+          <p class="en">Discovery, validation, execution, distribution, sales, and after-sales. Not sacred; four can be enough.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="1" open>
+    <summary><span class="sec-ts">2:40</span><span class="sec-ar">ليه دلوقتي؟ إيه اللي اتغير</span><span class="sec-en">Why now: what changed</span><span class="sec-n">5</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="160" data-sec="1">
+        <button class="node-btn" type="button">
+          <span class="ts">2:40</span>
+          <span class="titles"><span class="ar">الـ AI بقى ينفّذ مش بس يرد</span><span class="en">AI executes, it no longer just replies</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مش شات بوت بيكتب إيميل وعرض تقديمي، ده بينفذ مهمة كاملة زي موظف: يشتغل في الأنظمة ويبعت ويرد.</p>
+          <p class="en">Not a chatbot drafting an email. It carries out a whole task like an employee: works in systems, sends, replies.</p>
+        </div>
+      </li>
+      <li class="node" data-t="220" data-sec="1">
+        <button class="node-btn" type="button">
+          <span class="ts">3:40</span>
+          <span class="titles"><span class="ar">السبب الأول: مهام أطول ودقة أعلى</span><span class="en">Reason one: longer tasks, better accuracy</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">المهام اللي بيخلصها بقت أطول وأدق، فبقى ينفع تسلمه شغل حقيقي مش جزء صغير.</p>
+          <p class="en">Tasks it completes are longer and more accurate, so real work can be handed over.</p>
+        </div>
+      </li>
+      <li class="node" data-t="260" data-sec="1">
+        <button class="node-btn" type="button">
+          <span class="ts">4:20</span>
+          <span class="titles"><span class="ar">السبب التاني: التكلفة بتقل</span><span class="en">Reason two: cost keeps falling</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">موديلز كانت مكلفة جدًا بقى لها اشتراك في حدود 20 دولار في الشهر على ChatGPT أو Claude.</p>
+          <p class="en">Models that were expensive now come with a roughly $20 a month subscription.</p>
+        </div>
+      </li>
+      <li class="node" data-t="280" data-sec="1">
+        <button class="node-btn" type="button">
+          <span class="ts">4:40</span>
+          <span class="titles"><span class="ar">السبب التالت: الربط وcomputer use</span><span class="en">Reason three: integrations and computer use</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">بيتصل بأنظمة الشركة، وبقى يقدر يستخدم أي برنامج على الكمبيوتر زي إنسان.</p>
+          <p class="en">It connects to company systems, and can now drive any program on your computer.</p>
+        </div>
+      </li>
+      <li class="node" data-t="800" data-sec="1">
+        <button class="node-btn" type="button">
+          <span class="ts">13:20</span>
+          <span class="titles"><span class="ar">رأيه في الوظائف</span><span class="en">His view on jobs</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الشركة هتنجز نفس الشغل بعدد أقل، بعضها هيقلل وبعضها هيتوسع. المتأثرين زي المبرمجين والمصممين يقدروا يبدأوا لوحدهم.</p>
+          <p class="en">Same work with fewer people: some firms shrink, some grow. Those hit, like engineers and designers, can start alone.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="2" open>
+    <summary><span class="sec-ts">5:20</span><span class="sec-ar">حوالي 20 فكرة في 5 مجموعات</span><span class="sec-en">About 20 ideas in five buckets</span><span class="sec-n">27</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="320" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">5:20</span>
+          <span class="titles"><span class="ar">الأفكار إلهام مش قائمة</span><span class="en">Ideas as inspiration, not a list</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">هو بيعرضها للاستلهام. القاسم المشترك: شغل كان محتاج شركة، بقى شخص واحد يعمله أرخص وأسرع.</p>
+          <p class="en">Offered as inspiration. The pattern: work that needed a company is now done by one person, cheaper and faster.</p>
+        </div>
+      </li>
+      <li class="node" data-t="360" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">6:00</span>
+          <span class="titles"><span class="ar">Know: بِع اللي تعرفه</span><span class="en">Know: sell what you know</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أول مجموعة: تبيع معرفة عندك بالفعل في مجال شغلك، مش المعرفة المنتشرة على النت.</p>
+          <p class="en">Bucket one: sell knowledge you already have from your field, not what is already all over the internet.</p>
+        </div>
+      </li>
+      <li class="node" data-t="400" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">6:40</span>
+          <span class="titles"><span class="ar">كورسات ومحتوى في مجالك</span><span class="en">Courses and content in your field</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">سنين خبرتك تتحول لفيديوهات وموشن جرافيك وبوستات، والـ AI بيعمل معظم الشغل.</p>
+          <p class="en">Years of expertise turned into videos, motion graphics and posts, with AI doing most of the work.</p>
+        </div>
+      </li>
+      <li class="node" data-t="540" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">9:00</span>
+          <span class="titles"><span class="ar">مستشار AI في مجالك</span><span class="en">AI consultant for your industry</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تتعلم أدوات الـ AI وتقدم ورش للشركات في مجال أنت فاهمه، لأنك بتفهم أرقام العميل.</p>
+          <p class="en">Learn the AI tools, then run workshops for companies in a field you know, because you understand their numbers.</p>
+        </div>
+      </li>
+      <li class="node" data-t="620" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">10:20</span>
+          <span class="titles"><span class="ar">Make: اصنع محتوى للآخرين</span><span class="en">Make: produce content for others</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">المجموعة التانية: إنتاج إعلانات وفيديوهات وصور للناس، بدل ما كل شركة توظف فريق.</p>
+          <p class="en">Bucket two: producing ads, videos and images for others instead of every business hiring a team.</p>
+        </div>
+      </li>
+      <li class="node" data-t="640" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">10:40</span>
+          <span class="titles"><span class="ar">وكالة ماركتينج من شخص واحد</span><span class="en">One-person marketing agency</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">إعلانات وفيديوهات وصور وبوستات، وفيه تولز كتير بتطلع الفيديوهات دي بسرعة.</p>
+          <p class="en">Ads, videos, images and posts, with tools that turn them out quickly.</p>
+        </div>
+      </li>
+      <li class="node" data-t="700" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">11:40</span>
+          <span class="titles"><span class="ar">وكالة إنتاج فيديو</span><span class="en">Video production agency</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">فيديوهات ترويجية وأفلام قصيرة. عيادة أو شركة عايزة فيلم صغير بقت في متناول شخص واحد.</p>
+          <p class="en">Promos and short films. A clinic or small firm that wants a film is now within one person&#x27;s reach.</p>
+        </div>
+      </li>
+      <li class="node" data-t="760" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">12:40</span>
+          <span class="titles"><span class="ar">ستوديو محتوى عقاري</span><span class="en">Real-estate content studio</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مخطط الوحدة وصورها ييجوا على واتساب، ويطلع فيديو للوحدة و3D وتشطيبات، بسعر رمزي.</p>
+          <p class="en">A floor plan and photos arrive on WhatsApp; a video, 3D views and finish options come back cheaply.</p>
+        </div>
+      </li>
+      <li class="node" data-t="880" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">14:40</span>
+          <span class="titles"><span class="ar">ستوديو إعادة تدوير البودكاست</span><span class="en">Podcast repurposing studio</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">حلقة طويلة تتحول reels وبوستات، بنص سعر الوكالات تقريبًا.</p>
+          <p class="en">A long episode becomes reels and posts, at about half an agency&#x27;s price.</p>
+        </div>
+      </li>
+      <li class="node" data-t="980" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">16:20</span>
+          <span class="titles"><span class="ar">بيرسونال براندنج للمديرين</span><span class="en">Personal branding for executives</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مقالات وبوستات شهرية بصوت العميل نفسه، وممكن تتخصص في قطاع واحد.</p>
+          <p class="en">Monthly articles and posts in the client&#x27;s own voice, possibly for one sector only.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1020" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">17:00</span>
+          <span class="titles"><span class="ar">Run: شغل إداري بيديره agents</span><span class="en">Run: admin work run by agents</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">المجموعة التالتة: خدمات إدارية متكررة، سلسلة agents بتعملها من أولها لآخرها.</p>
+          <p class="en">Bucket three: repetitive back-office services, run end to end by a chain of agents.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1100" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">18:20</span>
+          <span class="titles"><span class="ar">وكالة تعيين (ريكروتمنت)</span><span class="en">Recruitment agency</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">agent يدور على مرشحين، يرتب السير، يتواصل، يلخص أول مقابلة، ويسلّم قائمة قصيرة.</p>
+          <p class="en">An agent searches candidates, sorts CVs, reaches out, summarises the first screen and hands over a shortlist.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1200" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">20:00</span>
+          <span class="titles"><span class="ar">محاسبة كخدمة</span><span class="en">Accounting as a service</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">قيود ومطابقة فواتير وتنبيه على أي حاجة غريبة. شخص واحد يخدم حوالي 20 شركة.</p>
+          <p class="en">Entries, invoice matching and alerts on anything odd. One person can serve about twenty firms.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1260" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">21:00</span>
+          <span class="titles"><span class="ar">أونبوردينج للموظفين الجدد</span><span class="en">Onboarding for new hires</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">فيديوهات تدريب واختبارات قصيرة وagent يتابع الموظف الجديد.</p>
+          <p class="en">Training videos, short quizzes and an agent that follows up with each new hire.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1300" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">21:40</span>
+          <span class="titles"><span class="ar">دعم عملاء للمشروعات الصغيرة</span><span class="en">Customer support for small businesses</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">agent على واتساب أو ماسنجر يرد على الأسئلة ويحجز المواعيد، زي عيادة أو مركز.</p>
+          <p class="en">An agent on WhatsApp or Messenger answering questions and booking appointments, for a clinic or a studio.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1440" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">24:00</span>
+          <span class="titles"><span class="ar">Ship: اصنع منتجات</span><span class="en">Ship: make products</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">المجموعة الرابعة: منتجات بتتبيع، من كورس لكتاب لهدية مخصصة، مش خدمات.</p>
+          <p class="en">Bucket four: products that sell, from a course to a book to a personalised gift, not services.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1460" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">24:20</span>
+          <span class="titles"><span class="ar">منتجات رقمية لصنّاع المحتوى</span><span class="en">Digital products for creators</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تاخد مادة مؤثر أو خبير وتطلع كورس أو كتاب كامل، مقابل نسبة من الأرباح.</p>
+          <p class="en">Take a creator&#x27;s or expert&#x27;s material and turn out a full course or book for a share of the profit.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1540" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">25:40</span>
+          <span class="titles"><span class="ar">كتب وهدايا مخصّصة</span><span class="en">Custom books and gifts</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تلقط الترند، تصمم بالـ AI، وتشارك شركة طباعة للمجات والتيشيرتات. سرعتك ميزتك.</p>
+          <p class="en">Catch the trend, design with AI, partner with a printer for mugs and shirts. Speed is the edge.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1620" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">27:00</span>
+          <span class="titles"><span class="ar">محتوى للأطفال</span><span class="en">Content for kids</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">كتب تلوين وقصص ومواد تعليمية مخصصة، سوق كبير ومتكرر.</p>
+          <p class="en">Colouring books, stories and learning material, made to order. A big, repeat market.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1700" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">28:20</span>
+          <span class="titles"><span class="ar">Micro SaaS: برامج صغيرة باشتراك</span><span class="en">Micro SaaS: small tools on subscription</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">المجموعة الخامسة: أداة متخصصة جدًا لسوق صغير، بتتبيع باشتراك شهري.</p>
+          <p class="en">Bucket five: a very specialised tool for a narrow market, sold monthly.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1720" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">28:40</span>
+          <span class="titles"><span class="ar">أداة للعروض والمناقصات</span><span class="en">A tool for RFPs and bids</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تتعلم من مناقصات الشركة القديمة وعروضها وتطلع العرض الجديد، سوق واضح وممل لأي حد يعمله.</p>
+          <p class="en">It learns from a company&#x27;s past bids and drafts the next one. A clear, tedious job worth automating.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1780" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">29:40</span>
+          <span class="titles"><span class="ar">أتمتة لشركات التأمين</span><span class="en">Automation for insurers</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مراجعة طلبات التعويض ومطابقتها بالوثيقة والتغطية، شغل صغير الشركات بيعملوه يدوي.</p>
+          <p class="en">Claims review matched against the policy and its cover, done by hand in small insurers.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1820" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">30:20</span>
+          <span class="titles"><span class="ar">وكالة جلب عملاء ومبيعات</span><span class="en">Lead-gen and sales agency</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تسلّم قوائم عملاء محتملين مرتبة، تراسلهم، وتحجز اجتماعات. تتعمل كخدمة أو كأداة.</p>
+          <p class="en">Delivering sorted lead lists, messaging them and booking meetings, as a service or as a tool.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1860" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">31:00</span>
+          <span class="titles"><span class="ar">أداة جلب عملاء محتملين</span><span class="en">A lead-generation tool</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أداة تجيب بيانات تواصل من Apollo وZoomInfo وتشتغل لصالح فريق مبيعات صغير.</p>
+          <p class="en">A tool that pulls contact data from Apollo and ZoomInfo for a small sales team.</p>
+        </div>
+      </li>
+      <li class="node" data-t="1960" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">32:40</span>
+          <span class="titles"><span class="ar">خمس حاجات لازم تبقى في دماغك</span><span class="en">Five things to keep in mind</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">قبل ما تختار فكرة: استغل معرفتك، تعلّم الأدوات، تخصص، اختار سوق صغير، وسلّم الشغل للـ AI.</p>
+          <p class="en">Before choosing: use your knowledge, learn the tools, specialise, pick a small market, hand the work to AI.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2140" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">35:40</span>
+          <span class="titles"><span class="ar">القاسم المشترك: سوق صغير</span><span class="en">The common thread: a micro market</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مش بتكلم بلد كامل، بتكلم شريحة محددة، وده اللي يخلي شخص واحد يقدر يخدمها أحسن من شركة.</p>
+          <p class="en">Not a whole country, one narrow segment, which is what lets one person serve it better than a company.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2160" data-sec="2">
+        <button class="node-btn" type="button">
+          <span class="ts">36:00</span>
+          <span class="titles"><span class="ar">ابدأ كخدمة وحوّلها لمنتج</span><span class="en">Start as a service, then productise</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أسهل طريق: ابدأ خدمة بعميل حقيقي، ولما تتكرر حوّلها لأداة أو منتج.</p>
+          <p class="en">The easier path: start with a service and a real client, then turn the repeatable part into a product.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="3" open>
+    <summary><span class="sec-ts">36:40</span><span class="sec-ar">يعني إيه agent؟</span><span class="sec-en">What an agent actually is</span><span class="sec-n">12</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="2200" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">36:40</span>
+          <span class="titles"><span class="ar">شات بوت مش agent</span><span class="en">A chatbot is not an agent</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الـ agent هو AI يعرف يعمل شغلانة وينفذها، مش مجرد حاجة بتتكلم معاها وترد.</p>
+          <p class="en">An agent is AI that can do a job and carry it out, not something that only talks back.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2240" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">37:20</span>
+          <span class="titles"><span class="ar">المكوّن الأول: الموديل</span><span class="en">Part one: the model</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الموديل هو المخ. الأفضل لغير التقنيين موديل مغلق زي ChatGPT أو Claude، والمفتوح محتاج GPUs.</p>
+          <p class="en">The model is the brain. For non-technical people a closed model like ChatGPT or Claude is best; open ones need GPUs.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2300" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">38:20</span>
+          <span class="titles"><span class="ar">المكوّن التاني: الأدوات</span><span class="en">Part two: the tools</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">إكسل ونظام المحاسبة والHR والERP. من غير أدوات، الـ agent بيتكلم ومش بينفذ.</p>
+          <p class="en">Excel, accounting, HR, ERP. Without tools an agent talks but cannot act.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2320" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">38:40</span>
+          <span class="titles"><span class="ar">المكوّن التالت: الذاكرة</span><span class="en">Part three: memory</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">من غير ذاكرة بينسى وبيهلوس، والذاكرة هي اللي تخليه يبني على اللي عمله قبل كده.</p>
+          <p class="en">Without memory it forgets and drifts. Memory is what lets it build on what it already did.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2340" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">39:00</span>
+          <span class="titles"><span class="ar">المكوّن الرابع: الـ skills</span><span class="en">Part four: skills</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">طريقة الشغل مكتوبة خطوة خطوة. كل ما يغلط، تصلّح الـ skill، فيتحسن من غير ما تعيد الشرح.</p>
+          <p class="en">The method written down step by step. Each mistake becomes a fix in the skill, so it improves without re-explaining.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2460" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">41:00</span>
+          <span class="titles"><span class="ar">إيه اللي بيشتريه الـ 20 دولار</span><span class="en">What twenty dollars buys</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">اشتراك واحد على ChatGPT أو Claude بيديك الموديل والذاكرة والأدوات، والباقي مهارة في الاستخدام.</p>
+          <p class="en">One subscription gives you the model, memory and tools. The rest is skill in using them.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2520" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">42:00</span>
+          <span class="titles"><span class="ar">الخصوصية: اقفل التدريب على بياناتك</span><span class="en">Privacy: turn off training on your data</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">فعّل خيار عدم استخدام بياناتك في التدريب، وابعد البيانات البنكية والحساسة عن الـ AI.</p>
+          <p class="en">Turn off training on your data, and keep banking and sensitive data away from the AI.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2580" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">43:00</span>
+          <span class="titles"><span class="ar">التلاتة اللي لازم يبقوا زي المية والهوا</span><span class="en">The three that must be second nature</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">skills وconnectors وplugins. هي الفرق بين اللي بيستخدم شات بوت واللي عنده agent بيشتغل فعلًا.</p>
+          <p class="en">Skills, connectors and plugins. That is the difference between using a chatbot and having an agent that works.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2620" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">43:40</span>
+          <span class="titles"><span class="ar">الـ plugins توليفة من الاتنين</span><span class="en">Plugins bundle the two</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">البلجن بجمع skills وconnectors في حزمة واحدة جاهزة لمجال معين.</p>
+          <p class="en">A plugin packs skills and connectors into one ready bundle for a field.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2680" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">44:40</span>
+          <span class="titles"><span class="ar">من أين تجيبهم</span><span class="en">Where to get them</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">من داخل التطبيقات، ومن مواقع زي skills.sh، ومن أصحابك، أو تعملها بنفسك بـ skill بتصنع skills.</p>
+          <p class="en">Inside the apps, from sites like skills.sh, from friends, or build them with a skill that writes skills.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2760" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">46:00</span>
+          <span class="titles"><span class="ar">اقرأ الـ skill قبل ما تشغّلها</span><span class="en">Read a skill before you run it</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الأمان أولًا: اقرأ أي skill قبل الاستخدام أو خلي الـ AI يراجعها لك.</p>
+          <p class="en">Security first: read any skill before using it, or have the AI review it for you.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2800" data-sec="3">
+        <button class="node-btn" type="button">
+          <span class="ts">46:40</span>
+          <span class="titles"><span class="ar">العب وجرّب</span><span class="en">Play with them</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أسرع طريقة تتعلم: جرّب plugins وskills كتير، خد skill من حد، وعدّل عليه.</p>
+          <p class="en">The fastest way to learn: try many plugins and skills, take one from someone, then adjust it.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="4" open>
+    <summary><span class="sec-ts">47:40</span><span class="sec-ar">ست مستويات لبناء الـ agents</span><span class="sec-en">Six levels of building agents</span><span class="sec-n">9</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="2860" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">47:40</span>
+          <span class="titles"><span class="ar">المستوى 1: مساحة عمل على الكمبيوتر</span><span class="en">Level 1: an AI workspace on the desktop</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تطبيقات ChatGPT وClaude على الكمبيوتر، ومعاها skills وconnectors وplugins ومهام مجدولة. مش محتاج خلفية تقنية.</p>
+          <p class="en">The ChatGPT and Claude desktop apps with skills, connectors, plugins and scheduled tasks. No technical background.</p>
+        </div>
+      </li>
+      <li class="node" data-t="2920" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">48:40</span>
+          <span class="titles"><span class="ar">المستوى 2: مساعد دائم على الموبايل</span><span class="en">Level 2: an always-on mobile assistant</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مدير مكتب بيبادر، يرتّب يومك ويقولك المطلوب، بدل ما تفتح التطبيق وتسأل.</p>
+          <p class="en">A chief-of-staff that takes the initiative, orders your day and tells you what is due.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3060" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">51:00</span>
+          <span class="titles"><span class="ar">المستوى 3: agents متخصصين على الكلاود</span><span class="en">Level 3: specialised agents in the cloud</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">agent لكل وظيفة ومعاهم agent مدير، شغالين على الكلاود مش على جهازك.</p>
+          <p class="en">One agent per function plus a manager agent, running in the cloud rather than on your machine.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3220" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">53:40</span>
+          <span class="titles"><span class="ar">المستوى 4: أتمتة مرئية</span><span class="en">Level 4: visual automation</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">n8n وZapier: خطوات ثابتة بقواعد، مش بتستهلك tokens، مناسبة للشغل المتكرر.</p>
+          <p class="en">n8n and Zapier: fixed steps on rules, no token cost, right for repeated work.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3260" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">54:20</span>
+          <span class="titles"><span class="ar">إمتى أتمتة وإمتى agent</span><span class="en">When to automate, when to use an agent</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الخطوات الثابتة للأتمتة، والحاجات اللي محتاجة تقدير زي تصنيف إيميل لـ agent. امزج بينهم.</p>
+          <p class="en">Fixed steps to automation, judgement calls like sorting an email to an agent. Mix the two.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3400" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">56:40</span>
+          <span class="titles"><span class="ar">المستوى 5: منصات مفتوحة على جهازك</span><span class="en">Level 5: open platforms on your machine</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">زي Hermes وOpenClaw: تختار الموديل لكل مهمة، تحكم وخصوصية أكتر، ومحتاج شوية خبرة.</p>
+          <p class="en">Tools like Hermes and OpenClaw: choose the model per task, more control and privacy, needs some experience.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3520" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">58:40</span>
+          <span class="titles"><span class="ar">المستوى 6: أدوات المبرمجين</span><span class="en">Level 6: developer frameworks</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">OpenAI Agents SDK وGoogle ADK وClaude Agent SDK، لمين عايز يبني حاجة مخصصة.</p>
+          <p class="en">OpenAI Agents SDK, Google ADK, Claude Agent SDK, for building something custom.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3560" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">59:20</span>
+          <span class="titles"><span class="ar">امزج بين المستويات</span><span class="en">Mix the levels</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مش لازم تختار مستوى واحد، والمهم إنك متقفزش على المتقدم قبل ما تجرب الأول.</p>
+          <p class="en">You do not have to pick one, and the point is not to jump ahead before trying the first.</p>
+        </div>
+      </li>
+      <li class="node" data-t="3600" data-sec="4">
+        <button class="node-btn" type="button">
+          <span class="ts">1:00:00</span>
+          <span class="titles"><span class="ar">ابدأ من المستوى الأول</span><span class="en">Start at level one</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">ابدأ بأبسط حاجة، واتشقلب وجرّب، لأن التجربة هي اللي بتعلم. والأدوات بتتغير كل أسبوعين.</p>
+          <p class="en">Start with the simplest thing and experiment, because trying is what teaches. The tools change every couple of weeks.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="5" open>
+    <summary><span class="sec-ts">1:05:00</span><span class="sec-ar">المرحلة 1: اكتشاف الفكرة</span><span class="sec-en">Stage 1: finding the idea</span><span class="sec-n">6</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="3900" data-sec="5">
+        <button class="node-btn" type="button">
+          <span class="ts">1:05:00</span>
+          <span class="titles"><span class="ar">ابدأ من مشكلة بتحتك بيها</span><span class="en">Start from a problem you live with</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أقوى فكرة بتيجي من مشكلة بتشوفها كل يوم في شغلك أو محيطك، مش من بحث على النت.</p>
+          <p class="en">The strongest idea comes from a problem you meet daily in your work or around you, not from browsing.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4000" data-sec="5">
+        <button class="node-btn" type="button">
+          <span class="ts">1:06:40</span>
+          <span class="titles"><span class="ar">تفوّق في الوقت أو التكلفة أو السهولة</span><span class="en">Win on time, cost or ease</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الفكرة تستاهل لو بتوفر وقت أو فلوس أو بتخلي الحاجة أسهل بشكل واضح.</p>
+          <p class="en">An idea earns its place if it clearly saves time, saves money, or makes something easier.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4040" data-sec="5">
+        <button class="node-btn" type="button">
+          <span class="ts">1:07:20</span>
+          <span class="titles"><span class="ar">مش لاقي مشكلة؟ استخدم Google Trends</span><span class="en">No problem in mind? Use Google Trends</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">اختار بلد وفترة، واعرف الناس بتدور على إيه، وقارن بين مجالات.</p>
+          <p class="en">Pick a country and a period, see what people search for, compare fields.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4120" data-sec="5">
+        <button class="node-btn" type="button">
+          <span class="ts">1:08:40</span>
+          <span class="titles"><span class="ar">شوف الناس بتدفع في إيه</span><span class="en">See what people pay for</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">Claude يفحص Fiverr وUpwork ويوريك أكتر الخدمات طلبًا واللي الناس بتدفع فيه فعلًا.</p>
+          <p class="en">Have Claude scan Fiverr and Upwork for the services with real demand and real payments.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4180" data-sec="5">
+        <button class="node-btn" type="button">
+          <span class="ts">1:09:40</span>
+          <span class="titles"><span class="ar">اقرأ تقييمات جوجل مابس</span><span class="en">Read Google Maps reviews</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الشكاوى المتكررة في التقييمات هي قائمة مشاكل جاهزة لسوق صغير محدد.</p>
+          <p class="en">Repeated complaints in reviews are a ready list of problems for a narrow market.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4200" data-sec="5">
+        <button class="node-btn" type="button">
+          <span class="ts">1:10:00</span>
+          <span class="titles"><span class="ar">اقرأ الجروبات والمنتديات</span><span class="en">Read groups and forums</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">جروبات المهندسين أو مجال معين فيها أسئلة متكررة، والـ AI يقدر يقرأها ويلخص الأنماط.</p>
+          <p class="en">Groups for a profession are full of repeated questions, and AI can read them and summarise the patterns.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="6" open>
+    <summary><span class="sec-ts">1:12:20</span><span class="sec-ar">المرحلة 2: التأكد من الطلب</span><span class="sec-en">Stage 2: proving demand</span><span class="sec-n">6</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="4340" data-sec="6">
+        <button class="node-btn" type="button">
+          <span class="ts">1:12:20</span>
+          <span class="titles"><span class="ar">بِع قبل ما تصنع</span><span class="en">Sell before you build</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">قاعدة قديمة في الاستارت أبس ومش لها علاقة بالـ AI: اتأكد إن حد هيدفع قبل ما تبني.</p>
+          <p class="en">An old startup rule with nothing to do with AI: confirm someone will pay before you build.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4440" data-sec="6">
+        <button class="node-btn" type="button">
+          <span class="ts">1:14:00</span>
+          <span class="titles"><span class="ar">كلّم العملاء واسأل عن البدائل والسعر</span><span class="en">Talk to customers about alternatives and price</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">إيه البديل اللي بيستخدموه دلوقتي، وبدفعوا كام، وإيه اللي ناقصهم فيه.</p>
+          <p class="en">What they use today, what they pay, and what is missing from it.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4520" data-sec="6">
+        <button class="node-btn" type="button">
+          <span class="ts">1:15:20</span>
+          <span class="titles"><span class="ar">استبيان من 5 أو 6 أسئلة</span><span class="en">A five or six question survey</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أسئلة قليلة، واحد منهم عن السعر. الناس ممكن تفاجئك برأي مختلف عن اللي في دماغك.</p>
+          <p class="en">Few questions, one of them about price. The answers often contradict what you assumed.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4580" data-sec="6">
+        <button class="node-btn" type="button">
+          <span class="ts">1:16:20</span>
+          <span class="titles"><span class="ar">خلي الـ AI يطلع الأنماط</span><span class="en">Let AI find the patterns</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تحط الإجابات للـ AI ويقسّمها حسب الشريحة ويطلعلك أنماط مش واضحة بالعين.</p>
+          <p class="en">Feed the answers in and have AI split them by segment and surface patterns you would miss.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4700" data-sec="6">
+        <button class="node-btn" type="button">
+          <span class="ts">1:18:20</span>
+          <span class="titles"><span class="ar">بروتوتايب سريع</span><span class="en">A quick prototype</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">Lovable أو Replit أو Claude Code، تطلع نسخة يجرّبها الناس في أيام مش شهور.</p>
+          <p class="en">Lovable, Replit or Claude Code: a version people can try in days, not months.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4780" data-sec="6">
+        <button class="node-btn" type="button">
+          <span class="ts">1:19:40</span>
+          <span class="titles"><span class="ar">أقوى إشارة: فلوس مقدّمًا</span><span class="en">The strongest signal: money up front</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">لما حد يدفع فعلًا قبل ما المنتج يكتمل، ده مش رأي، ده دليل.</p>
+          <p class="en">When someone actually pays before the product is finished, that is not an opinion, it is proof.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="7" open>
+    <summary><span class="sec-ts">1:20:20</span><span class="sec-ar">المرحلة 3: التنفيذ</span><span class="sec-en">Stage 3: building it</span><span class="sec-n">7</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="4820" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:20:20</span>
+          <span class="titles"><span class="ar">الـ MVP يحل أكبر مشكلة واحدة</span><span class="en">The MVP solves one problem</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أهم حاجة حددتها من كلام العملاء، اعملها الأول، وبعدين وسّع.</p>
+          <p class="en">Take the biggest problem your customers named, solve that first, then expand.</p>
+        </div>
+      </li>
+      <li class="node" data-t="4920" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:22:00</span>
+          <span class="titles"><span class="ar">ابنيه من skills وagents</span><span class="en">Build it from skills and agents</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مثال: وكالة فيديو محتاجة skill للموشن وسkill للمونتاج وskill للتعليق الصوتي، مش مبرمج لكل حاجة.</p>
+          <p class="en">A video agency needs a motion skill, an editing skill and a voice-over skill, not a developer for each.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5020" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:23:40</span>
+          <span class="titles"><span class="ar">أنت الموجّه والمراجع</span><span class="en">You direct and review</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الـ AI بينفذ، وأنت اللي تحدد الاتجاه وتلتقط الأخطاء. ده اللي بيمنع الشغل من إنه يطلع غلط.</p>
+          <p class="en">AI executes; you set direction and catch mistakes. That is what keeps the output from drifting.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5080" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:24:40</span>
+          <span class="titles"><span class="ar">vibe coding بيجيب النسخة الأولى</span><span class="en">Vibe coding gets the first version</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">لغير التقنيين: الـ vibe coding كافي لأول نسخة، بس مش كافي لمنتج فيه مستخدمين وبيانات.</p>
+          <p class="en">For non-technical people vibe coding is enough for a first version, not for a product with users and data.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5160" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:26:00</span>
+          <span class="titles"><span class="ar">ضيف مبرمج junior بنسبة</span><span class="en">Bring in a junior developer</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">لما يبقى في مستخدمين حقيقيين، ضيف مبرمج ولو junior بنسبة من الأرباح. أمان المنتج مش رفاهية.</p>
+          <p class="en">Once real users arrive, add a developer, even a junior, for a share. Product security is not optional.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5260" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:27:40</span>
+          <span class="titles"><span class="ar">فكرة: منصة استثمار صغير</span><span class="en">An idea: micro-investing in solopreneurs</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">آلية تمويل صغيرة للناس اللي بتعمل شركة شخص واحد، بدل شكل الاستثمار التقليدي.</p>
+          <p class="en">A small funding mechanism for one-person companies, instead of the traditional investment shape.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5340" data-sec="7">
+        <button class="node-btn" type="button">
+          <span class="ts">1:29:00</span>
+          <span class="titles"><span class="ar">فكرة: مدرسة للـ solopreneurs</span><span class="en">An idea: a school for solopreneurs</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أكاديمية بتعلم الـ AI والناس تعمل شركة لوحدها، الفكرة نفسها ممكن تبقى بيزنس.</p>
+          <p class="en">An academy teaching people to run a company alone with AI. The idea is itself a business.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="8" open>
+    <summary><span class="sec-ts">1:30:20</span><span class="sec-ar">المرحلة 4: الوصول للناس</span><span class="sec-en">Stage 4: distribution</span><span class="sec-n">5</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="5420" data-sec="8">
+        <button class="node-btn" type="button">
+          <span class="ts">1:30:20</span>
+          <span class="titles"><span class="ar">المحتوى هو الطريق</span><span class="en">Content is the route</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أرخص طريق للعميل: محتوى مفيد فعلًا في مجال أنت فاهمه، مش إعلانات.</p>
+          <p class="en">The cheapest route to customers: genuinely useful content in a field you know, not ads.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5480" data-sec="8">
+        <button class="node-btn" type="button">
+          <span class="ts">1:31:20</span>
+          <span class="titles"><span class="ar">الفيديو البشري بيتلفت</span><span class="en">Human video stands out</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">وسط كثرة محتوى الـ AI، الفيديو الحقيقي بقى يلفت النظر. هو بيصور 99% من فيديوهاته بالموبايل.</p>
+          <p class="en">Amid AI-made content, real human video draws the eye. He films 99% of his own on a phone.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5540" data-sec="8">
+        <button class="node-btn" type="button">
+          <span class="ts">1:32:20</span>
+          <span class="titles"><span class="ar">لو مش هتصور، سلّمها لـ AI بترتيب</span><span class="en">If you won&#x27;t film, hand it to AI in order</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الترتيب: فيديوهاتك مقطعة، ثم فيديو AI فيه قيمة حقيقية، ثم صوتك المستنسخ، ثم مقالات.</p>
+          <p class="en">The order: your own clips, then AI video with real value, then your cloned voice, then written posts.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5600" data-sec="8">
+        <button class="node-btn" type="button">
+          <span class="ts">1:33:20</span>
+          <span class="titles"><span class="ar">قطع الطويل لقصير</span><span class="en">Cut long into short</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">فيديو طويل يتقطع reels، والـ AI يساعد في الاختيار والترتيب والنسخ.</p>
+          <p class="en">A long video becomes reels, with AI helping pick, order and caption.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5620" data-sec="8">
+        <button class="node-btn" type="button">
+          <span class="ts">1:33:40</span>
+          <span class="titles"><span class="ar">شوف مين بيتفاعل</span><span class="en">Watch who responds</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الـ AI يحلل أي البوستات والفيديوهات اللي جابت تفاعل، فتكرر الشكل مش الموضوع.</p>
+          <p class="en">AI analyses which posts and videos drew engagement, so you repeat the shape, not the topic.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="9" open>
+    <summary><span class="sec-ts">1:34:20</span><span class="sec-ar">المرحلة 5: البيع</span><span class="sec-en">Stage 5: selling</span><span class="sec-n">6</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="5660" data-sec="9">
+        <button class="node-btn" type="button">
+          <span class="ts">1:34:20</span>
+          <span class="titles"><span class="ar">حدد العميل المثالي</span><span class="en">Define the ideal customer</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">ICP واضح: مين هو، فين بيتكلم، وإيه اللي بيوجعه. من غيره كل مجهود البيع بيتبدد.</p>
+          <p class="en">A clear ICP: who they are, where they talk, what hurts. Without it sales effort scatters.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5740" data-sec="9">
+        <button class="node-btn" type="button">
+          <span class="ts">1:35:40</span>
+          <span class="titles"><span class="ar">اقرأ كلام الناس</span><span class="en">Read what people say</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الـ AI يقرأ لينكد إن وفيسبوك ويطلع مين بيعاني من المشكلة اللي بتبيعها، من كلامهم هم.</p>
+          <p class="en">AI reads LinkedIn and Facebook and finds who describes your problem in their own words.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5820" data-sec="9">
+        <button class="node-btn" type="button">
+          <span class="ts">1:37:00</span>
+          <span class="titles"><span class="ar">متعملش سبام</span><span class="en">No spam</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الرسائل الجماعية تعرض حساباتك للحظر وتحرق السوق. تواصل مع عدد قليل بجدية.</p>
+          <p class="en">Bulk messages get accounts blocked and burn the market. Reach a few people properly.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5860" data-sec="9">
+        <button class="node-btn" type="button">
+          <span class="ts">1:37:40</span>
+          <span class="titles"><span class="ar">اسكراب السوق وابعت</span><span class="en">Scrape the market and reach out</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مثال: كل العيادات في منطقة معينة، ايميلاتهم، ورسالة مخصصة لكل واحدة.</p>
+          <p class="en">Example: every clinic in one district, their emails, and a message written for each.</p>
+        </div>
+      </li>
+      <li class="node" data-t="5940" data-sec="9">
+        <button class="node-btn" type="button">
+          <span class="ts">1:39:00</span>
+          <span class="titles"><span class="ar">راقب إشارات الشراء</span><span class="en">Watch buying signals</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">توظيف كتير، فرع جديد، شركة لسه فاتحة: دي لحظات يكون فيها الاحتياج واضح.</p>
+          <p class="en">Heavy hiring, a new branch, a firm just opened: moments when the need is visible.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6000" data-sec="9">
+        <button class="node-btn" type="button">
+          <span class="ts">1:40:00</span>
+          <span class="titles"><span class="ar">دورك توجّه وتراجع</span><span class="en">Your job is to direct</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مش مطلوب منك تعمل كل حاجة بإيدك، مطلوب تدير المكنة وتتدخل في اللي محتاج إنسان.</p>
+          <p class="en">You are not meant to do everything by hand; you run the machine and step in where a human is needed.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="10" open>
+    <summary><span class="sec-ts">1:42:00</span><span class="sec-ar">المرحلة 6: بعد البيع</span><span class="sec-en">Stage 6: after the sale</span><span class="sec-n">4</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="6120" data-sec="10">
+        <button class="node-btn" type="button">
+          <span class="ts">1:42:00</span>
+          <span class="titles"><span class="ar">أونبوردينج العميل</span><span class="en">Onboarding the customer</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أول أسبوع بيحدد إذا كان العميل هيفضل أو يمشي، والـ AI يقدر يمشي الخطوات كلها.</p>
+          <p class="en">The first week decides whether a customer stays. AI can run those steps.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6160" data-sec="10">
+        <button class="node-btn" type="button">
+          <span class="ts">1:42:40</span>
+          <span class="titles"><span class="ar">خدمة عملاء من قاعدة معرفتك</span><span class="en">Support from your own knowledge base</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الـ agent يجاوب من مصادر أنت جهزتها، مش من دماغه، عشان ما يخترعش إجابات.</p>
+          <p class="en">The agent answers from sources you prepared, not from its imagination, so it cannot invent answers.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6220" data-sec="10">
+        <button class="node-btn" type="button">
+          <span class="ts">1:43:40</span>
+          <span class="titles"><span class="ar">تواصل دوري بمواعيد</span><span class="en">Scheduled check-ins</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">متابعة مجدولة دورية بتخلي العميل حاسس إنه مش مجرد رقم، وبتقلل التسريب.</p>
+          <p class="en">Scheduled follow-ups keep a customer from feeling like a number and cut churn.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6240" data-sec="10">
+        <button class="node-btn" type="button">
+          <span class="ts">1:44:00</span>
+          <span class="titles"><span class="ar">كروس سيل وأب سيل</span><span class="en">Cross-sell and upsell</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">عندك تاريخ كل عميل، فالـ AI يقترح اللي يناسبه في الوقت المناسب.</p>
+          <p class="en">With each customer&#x27;s history, AI suggests the right offer at the right time.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+  <details class="sec" data-sec="11" open>
+    <summary><span class="sec-ts">1:44:40</span><span class="sec-ar">الخلاصة</span><span class="sec-en">Closing</span><span class="sec-n">8</span></summary>
+    <ul class="nodes">
+      <li class="node" data-t="6280" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:44:40</span>
+          <span class="titles"><span class="ar">اسأل: هل agent يقدر يعملها؟</span><span class="en">Ask: can an agent do this?</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">كن agent first: في كل مهمة اسأل الأول لو agent يقدر يعملها، وخليك أنت للتوجيه والمراجعة.</p>
+          <p class="en">Be agent first: ask whether an agent can do each task, and keep direction and review for yourself.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6300" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:45:00</span>
+          <span class="titles"><span class="ar">ابقَ لوحدك فترة</span><span class="en">Stay solo for a while</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">متجيبش شريك من أول يوم. ضيف مبرمج قبل المستخدمين الحقيقيين، ومحاسب لما تكبر، حسب الحاجة.</p>
+          <p class="en">Do not add a partner on day one. Add a developer before real users, an accountant as you grow.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6380" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:46:20</span>
+          <span class="titles"><span class="ar">أكبر عائق هو البداية</span><span class="en">The biggest obstacle is starting</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">مش تعلّم الأدوات، البداية. الناس بتقعد سنين تتعلم ومتبدأش.</p>
+          <p class="en">Not learning the tools, starting. People spend years learning and never begin.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6440" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:47:20</span>
+          <span class="titles"><span class="ar">أسبوعين للنسخة الأولى</span><span class="en">Two weeks to a first version</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">أي فكرة لازم توصل لنسخة أولى في أسبوعين على الأكثر، وإلا يبقى فيه حاجة غلط.</p>
+          <p class="en">Any idea should reach a first version within two weeks, or something is wrong.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6460" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:47:40</span>
+          <span class="titles"><span class="ar">الفشل السريع أرخص</span><span class="en">Failing fast is cheaper</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">تفشل بسرعة أحسن من إنك تقعد سنين ندمان على حاجة عملتها أو ما عملتهاش.</p>
+          <p class="en">Failing quickly beats years of regret over something you did or never did.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6500" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:48:20</span>
+          <span class="titles"><span class="ar">الـ AI Coach بتاعه</span><span class="en">His AI coach</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">plugin على ChatGPT في انتظار موافقة، هدفه يبقى مساعد شخصي في القرارات.</p>
+          <p class="en">A ChatGPT plugin awaiting approval, meant as a personal assistant for decisions.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6540" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:49:00</span>
+          <span class="titles"><span class="ar">ملخص الفيديو</span><span class="en">The talk in one minute</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الأفكار، الـ agents، والمراحل الست. والخلاصة إن الأدوات بقت في متناول شخص واحد.</p>
+          <p class="en">The ideas, the agents and the six stages. The point: the tools are now within one person&#x27;s reach.</p>
+        </div>
+      </li>
+      <li class="node" data-t="6700" data-sec="11">
+        <button class="node-btn" type="button">
+          <span class="ts">1:51:40</span>
+          <span class="titles"><span class="ar">ابدأ من امبارح</span><span class="en">Start yesterday</span></span>
+        </button>
+        <div class="body">
+          <p class="ar">الحركة بركة: انزل وجرّب 50 حاجة، والفشل جزء من الطريق.</p>
+          <p class="en">Momentum matters: get out and try fifty things, and treat failing as part of the path.</p>
+        </div>
+      </li>
+    </ul>
+  </details>
+    </div>
+    <div class="note">
+      <p style="margin:0 0 6px">الفيديو والأفكار والكلام كله لعمر ماهر. الصفحة دي ملخص وخريطة من إعداد كريم راضي، وكل النقاط مبنية على تفريغ الفيديو نفسه.</p>
+      <p style="margin:0">التوقيتات مضبوطة على حدود المقاطع اللي التفريغ اتقسم عليها، فالنقطة بتوصل قبل الجملة اللي بتقولها بثانية أو اتنين، مش بعدها. لو الفيديو مش بيفتح، <a href="https://www.facebook.com/watch/?v=1705141834648862" target="_blank" rel="noopener">افتحه على فيسبوك</a>.</p>
+    </div>
+    <footer>خريطة ذهنية من إعداد كريم راضي · المحتوى لعمر ماهر</footer>
+  </main>
+
+  <aside class="player-col">
+    <div class="player"><iframe id="player" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FOmarMaherAI%2Fvideos%2F1705141834648862%2F&show_text=false&width=734&t=0" allowfullscreen allow="autoplay; fullscreen; encrypted-media; picture-in-picture" title="فيديو عمر ماهر"></iframe></div>
+    <div class="now" id="now">اضغط أي نقطة في الخريطة، والفيديو هيروح للحظة اللي اتقالت فيها.</div>
+  </aside>
+</div>
+</div>
+
+<script>
+(function(){
+  var iframe = document.getElementById('player');
+  var now = document.getElementById('now');
+  var base = "https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2FOmarMaherAI%2Fvideos%2F1705141834648862%2F&show_text=false&width=734";
+  var n = 0;
+
+  function fmt(s){
+    var m = Math.floor(s/60), sec = s%60;
+    return m + ':' + (sec<10?'0':'') + sec;
+  }
+
+  function seek(t, label){
+    n += 1;
+    iframe.src = base + '&t=' + t + '&autoplay=true&_r=' + n;
+    if(label){
+      now.innerHTML = '<b>' + label + '</b> · <span class="t">' + fmt(t) + '</span>';
+    } else {
+      now.innerHTML = 'الفيديو رايح للثانية <span class="t">' + fmt(t) + '</span>';
+    }
+  }
+
+  document.querySelectorAll('li.node').forEach(function(li){
+    var t = parseInt(li.getAttribute('data-t'), 10);
+    var btn = li.querySelector('.node-btn');
+    btn.addEventListener('click', function(){
+      var label = li.querySelector('.titles .ar').textContent;
+      document.querySelectorAll('li.node.active').forEach(function(a){ a.classList.remove('active'); });
+      li.classList.add('active');
+      li.classList.add('open');
+      seek(t, label);
+    });
+  });
+
+  document.getElementById('expand').addEventListener('click', function(){
+    document.querySelectorAll('details.sec').forEach(function(d){ d.open = true; });
+  });
+  document.getElementById('collapse').addEventListener('click', function(){
+    document.querySelectorAll('details.sec').forEach(function(d){ d.open = false; });
+  });
+
+  var q = document.getElementById('q');
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase();
+    document.querySelectorAll('details.sec').forEach(function(d){
+      var hits = 0;
+      d.querySelectorAll('li.node').forEach(function(li){
+        var txt = li.textContent.toLowerCase();
+        var ok = !v || txt.indexOf(v) !== -1;
+        li.style.display = ok ? '' : 'none';
+        if(ok) hits++;
+      });
+      d.style.display = (hits || !v) ? '' : 'none';
+      if(v) d.open = hits > 0;
+    });
+  });
+})();
+</script>
+</body>
+</html>
